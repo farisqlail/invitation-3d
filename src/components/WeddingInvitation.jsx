@@ -1018,11 +1018,24 @@ export default function WeddingInvitation({ guest = null }) {
       {/* 1. LAYAR PEMBUKA SPLASH */}
       {!splashDone && (
         <div ref={splashRef} className="s-splash" aria-hidden={splashDone}>
-          <img
-            src="/assets/logo-dark.svg"
-            alt="Pawarto Palakrama Faris & Vita"
-            className="s-splash__logo"
-          />
+          <div className="s-splash__logo">
+            <div className="s-splash__aksara-row" aria-hidden="true">
+              <span className="s-splash__rule" />
+              <span className="s-splash__aksara">ꦥꦮꦂꦠꦺꦴꦱ꧀ꦱꦸꦕꦶꦥꦭꦏꦿꦩ</span>
+              <span className="s-splash__rule" />
+            </div>
+            <div className="s-splash__title-wrap">
+              <svg className="s-splash__sparkle s-splash__sparkle--tl" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+                <path d="M18 0 C18 11 25 18 36 18 C25 18 18 25 18 36 C18 25 11 18 0 18 C11 18 18 11 18 0 Z" fill="currentColor" />
+              </svg>
+              <h2 className="s-splash__title">Faris &amp; Vita</h2>
+              <svg className="s-splash__sparkle s-splash__sparkle--br" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M12 0 C12 7.5 16.5 12 24 12 C16.5 12 12 16.5 12 24 C12 16.5 7.5 12 0 12 C7.5 12 12 7.5 12 0 Z" fill="currentColor" />
+              </svg>
+            </div>
+            <p className="s-splash__sub">Undangan Pernikahan</p>
+            <p className="s-splash__meta">10 JANUARI 2027 &nbsp;&middot;&nbsp; SURABAYA</p>
+          </div>
           {guestName && (
             <div className="s-splash__guest">
               <span className="s-splash__guest-label">Kepada Yth.</span>

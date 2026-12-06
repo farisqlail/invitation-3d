@@ -1,4 +1,4 @@
-<svg width="680" height="280" viewBox="-60 -10 680 280" fill="none" overflow="visible" style="overflow: visible;" xmlns="http://www.w3.org/2000/svg">
+<svg width="560" height="270" viewBox="0 -6 560 270" fill="none" overflow="visible" style="overflow: visible;" xmlns="http://www.w3.org/2000/svg">
   <defs>
     <style>
       @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,400;1,600&amp;family=Jost:wght@400;600&amp;family=Noto+Sans+Javanese:wght@500;600&amp;display=swap');
@@ -11,22 +11,22 @@
       .sub-aksara-dark {
         font-family: 'Noto Sans Javanese', 'Javanese Text', serif;
         font-weight: 500;
-        font-size: 16px;
+        font-size: 20px;
         fill: #D4AF37;
         letter-spacing: 0.04em;
       }
       .sub-jawa-dark {
         font-family: 'Jost', sans-serif;
         font-weight: 500;
-        letter-spacing: 0.28em;
+        letter-spacing: 0.24em;
         text-transform: uppercase;
-        font-size: 13px;
+        font-size: 16px;
         fill: #9C7A54;
       }
       .badge-indo-dark {
         font-family: 'Cormorant Garamond', Georgia, serif;
         font-style: italic;
-        font-size: 26px;
+        font-size: 38px;
         fill: #12553F;
         letter-spacing: 0.04em;
       }
@@ -37,19 +37,18 @@
   </defs>
 
   <!-- Sparkle stars -->
-  <path class="sparkle-dark" d="M195 90 C195 99 203 103 212 103 C203 103 195 107 195 116 C195 107 187 103 178 103 C187 103 195 99 195 90 Z" />
-  <path class="sparkle-dark" d="M375 145 C375 151 381 154 387 154 C381 154 375 157 375 163 C375 157 369 154 363 154 C369 154 375 151 375 145 Z" />
-  <path class="sparkle-dark" d="M140 185 C140 189 144 191 148 191 C144 191 140 193 140 197 C140 193 136 191 132 191 C136 191 140 189 140 185 Z" />
+  <path class="sparkle-dark" d="M120 74 C120 84 128 88 138 88 C128 88 120 92 120 102 C120 92 112 88 102 88 C112 88 120 84 120 74 Z" />
+  <path class="sparkle-dark" d="M440 132 C440 138 446 141 452 141 C446 141 440 144 440 150 C440 144 434 141 428 141 C434 141 440 138 440 132 Z" />
 
   <!-- Top label: Aksara Jawa (Pawartos Suci Palakrama) -->
-  <text x="280" y="44" text-anchor="middle" class="sub-aksara-dark">ꦥꦮꦂꦠꦺꦴꦱ꧀ꦱꦸꦕꦶꦥꦭꦏꦿꦩ</text>
-  <line x1="80" y1="38" x2="160" y2="38" stroke="#D4AF37" stroke-width="1" stroke-opacity="0.6"/>
-  <line x1="400" y1="38" x2="480" y2="38" stroke="#D4AF37" stroke-width="1" stroke-opacity="0.6"/>
+  <text x="280" y="38" text-anchor="middle" class="sub-aksara-dark">ꦥꦮꦂꦠꦺꦴꦱ꧀ꦱꦸꦕꦶꦥꦭꦏꦿꦩ</text>
+  <line x1="60" y1="32" x2="145" y2="32" stroke="#D4AF37" stroke-width="1" stroke-opacity="0.6"/>
+  <line x1="415" y1="32" x2="500" y2="32" stroke="#D4AF37" stroke-width="1" stroke-opacity="0.6"/>
 
   <!-- Main calligraphy: Faris & Vita -->
-  <text x="280" y="142" text-anchor="middle" class="title-script-dark" font-size="102">Faris &amp; Vita</text>
+  <text x="280" y="138" text-anchor="middle" class="title-script-dark" font-size="112">Faris &amp; Vita</text>
 
   <!-- Bottom lockup: Undangan Pernikahan -->
   <text x="280" y="196" text-anchor="middle" class="badge-indo-dark">Undangan Pernikahan</text>
-  <text x="280" y="232" text-anchor="middle" class="sub-jawa-dark" font-size="11" fill="#9C7A54" fill-opacity="0.9">10 JANUARI 2027 · SURABAYA</text>
+  <text x="280" y="236" text-anchor="middle" class="sub-jawa-dark" fill="#9C7A54" fill-opacity="0.9">10 JANUARI 2027 · SURABAYA</text>
 </svg>
