@@ -1103,7 +1103,7 @@ export class GardenWorld {
           { text: 'WAKTU & TEMPAT', font: '500 28px monospace', color: '#f3c677', lineHeight: 58 },
           { text: 'Minggu, 10 Januari 2027', font: '600 48px Georgia, serif', color: '#ffffff', lineHeight: 64 },
           { text: 'Akad Nikah: 08.00 s/d 10.00 WIB', font: '500 34px sans-serif', color: '#f3c677', lineHeight: 52 },
-          { text: 'Resepsi Pernikahan: 11.00 s/d 14.00 WIB', font: '500 34px sans-serif', color: '#f3c677', lineHeight: 64 },
+          { text: 'Resepsi Pernikahan: 10.00 - 12.30 WIB', font: '500 34px sans-serif', color: '#f3c677', lineHeight: 64 },
           { text: 'Gedung Bangsal Pancasila UWKS', font: '600 36px sans-serif', color: '#ffffff', lineHeight: 48 },
           { text: 'Surabaya, Jawa Timur', font: '400 32px sans-serif', color: '#f5e3be', lineHeight: 46 }
         ]

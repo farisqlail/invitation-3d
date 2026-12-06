@@ -6,7 +6,7 @@
         font-family: 'Cormorant Garamond', Georgia, serif;
         font-style: italic;
         font-weight: 400;
-        fill: #58111A;
+        fill: #0B3D2E;
       }
       .sub-aksara-dark {
         font-family: 'Noto Sans Javanese', 'Javanese Text', serif;
@@ -27,7 +27,7 @@
         font-family: 'Cormorant Garamond', Georgia, serif;
         font-style: italic;
         font-size: 26px;
-        fill: #3D0C11;
+        fill: #12553F;
         letter-spacing: 0.04em;
       }
       .sparkle-dark {

@@ -28,7 +28,7 @@ export async function generateMetadata({ params }) {
       locale: 'id_ID',
       images: [
         {
-          url: '/assets/photos/hero-1.png',
+          url: '/assets/photos/rez-1746.jpg',
           alt: `Undangan Pernikahan Faris & Vita untuk ${guest.nama}`,
         },
       ],

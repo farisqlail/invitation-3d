@@ -2,8 +2,8 @@
 // AUDIO ENGINE: Romantic Garden Piano + Atmos Pad Synth & Custom MP3 Player
 // ============================================================================
 
-// File MP3 Ardhito Pramono - Waking Up Together With You (Instrumental)
-export const DEFAULT_MP3_URL = '/audio/waking-up-together-with-you.mp3';
+// Lagu Latar Undangan (dimulai dari menit 02:37, looping)
+export const DEFAULT_MP3_URL = '/audio/someone-to-stay-2m37.mp3';
 
 export class GardenAudioEngine {
   constructor() {

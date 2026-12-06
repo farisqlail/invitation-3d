@@ -1,12 +1,11 @@
 import './globals.css';
-import { Cormorant_Garamond, Noto_Serif_JP, Jost } from 'next/font/google';
+import { Hedvig_Letters_Serif, Noto_Serif_JP, Jost } from 'next/font/google';
 import { getSiteUrl } from '@/lib/guests';
 
-const cormorant = Cormorant_Garamond({
+const hedvigSerif = Hedvig_Letters_Serif({
   subsets: ['latin'],
-  weight: ['300', '400', '500', '600'],
-  style: ['normal', 'italic'],
-  variable: '--font-cormorant',
+  axes: ['opsz'],
+  variable: '--font-hedvig-serif',
   display: 'swap',
 });
 
@@ -37,7 +36,7 @@ export const metadata = {
     locale: 'id_ID',
     images: [
       {
-        url: '/assets/photos/hero-1.png',
+        url: '/assets/photos/rez-1746.jpg',
         alt: 'Undangan Pernikahan Faris & Vita',
       },
     ],
@@ -48,14 +47,14 @@ export const viewport = {
   width: 'device-width',
   initialScale: 1,
   maximumScale: 5,
-  themeColor: '#F4EFE6',
+  themeColor: '#0B3D2E',
 };
 
 export default function RootLayout({ children }) {
   return (
     <html
       lang="id"
-      className={`${cormorant.variable} ${notoSerifJP.variable} ${jost.variable}`}
+      className={`${hedvigSerif.variable} ${notoSerifJP.variable} ${jost.variable}`}
     >
       <head>
         <link rel="preconnect" href="https://fonts.googleapis.com" />
