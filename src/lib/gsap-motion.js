@@ -70,9 +70,9 @@ export function scrollToTarget(target, duration = 1.25) {
 }
 
 function attachReplayTriggers(trigger, onEnterPlay, onResetOffscreen) {
-  const state = { active: false };
+  const state = { active: false, killed: false };
 
-  ScrollTrigger.create({
+  const enterTrigger = ScrollTrigger.create({
     trigger,
     start: 'top 90%',
     onEnter: () => {
@@ -85,6 +85,15 @@ function attachReplayTriggers(trigger, onEnterPlay, onResetOffscreen) {
         onEnterPlay();
       }
     },
+    onRefresh: (self) => {
+      if (self.progress > 0 && !state.active) {
+        state.active = true;
+        onEnterPlay();
+      }
+    },
+    onKill: () => {
+      state.killed = true;
+    },
   });
 
   ScrollTrigger.create({
@@ -96,6 +105,7 @@ function attachReplayTriggers(trigger, onEnterPlay, onResetOffscreen) {
     },
   });
 
+  state.enterTrigger = enterTrigger;
   return state;
 }
 
@@ -259,6 +269,12 @@ export function maskTextLinesOnScroll(selector, opts = {}) {
       linesClass: 's-split-line',
       autoSplit: true,
       onSplit: (self) => {
+        if (triggerState.killed || !el.isConnected || !self.lines?.length) return;
+
+        const wasPlaying = currentTl?.isActive() ?? false;
+        const prevProgress = currentTl ? currentTl.progress() : 0;
+        if (currentTl) currentTl.kill();
+
         const tl = gsap.timeline({ paused: true });
         tl.fromTo(
           self.lines,
@@ -279,11 +295,14 @@ export function maskTextLinesOnScroll(selector, opts = {}) {
         const rect = trigger.getBoundingClientRect();
         if (triggerState.active || rect.top < window.innerHeight * 0.9) {
           triggerState.active = true;
-          tl.progress(1);
+          if (wasPlaying && prevProgress > 0 && prevProgress < 1) {
+            tl.progress(prevProgress).play();
+          } else {
+            tl.progress(1);
+          }
         } else {
           tl.progress(0);
         }
-        return tl;
       },
     });
   });

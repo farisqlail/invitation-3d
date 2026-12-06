@@ -181,21 +181,93 @@ export default function WeddingInvitation({ guest = null }) {
         gsap.set('.s-hero__arsip-card', { clipPath: 'inset(100% 0% 0% 0%)', autoAlpha: 0.01 });
         gsap.set('.s-hero__arsip-thumb', { clipPath: 'inset(100% 0% 0% 0%)' });
 
-        const splitHeroTargets = ['.s-hero__title', '.s-hero__sub', '.s-hero__announcement']
-          .map((sel) => rootRef.current.querySelector(sel))
-          .filter(Boolean);
+        let disposed = false;
 
-        const heroSplitInstances = splitHeroTargets.map((el) =>
-          SplitText.create(el, {
+        const createHeroSplitReveal = (selector, { duration = 0.85, stagger = 0.06 } = {}) => {
+          const el = rootRef.current?.querySelector(selector);
+          if (!el) return null;
+
+          const state = {
+            split: null,
+            tween: null,
+            phase: 'idle',
+            play: null,
+          };
+
+          const runReveal = (lines, startProgress = 0) => {
+            if (disposed || !lines || lines.length === 0) {
+              state.phase = 'done';
+              return null;
+            }
+            if (state.tween) state.tween.kill();
+            const tween = gsap.fromTo(
+              lines,
+              { yPercent: 115, autoAlpha: 0 },
+              {
+                yPercent: 0,
+                autoAlpha: 1,
+                duration,
+                stagger,
+                ease: 'editorial',
+                clearProps: 'transform,opacity,visibility',
+                onComplete: () => {
+                  state.phase = 'done';
+                },
+              }
+            );
+            if (startProgress > 0 && startProgress < 1) {
+              tween.progress(startProgress);
+            }
+            state.tween = tween;
+            return tween;
+          };
+
+          state.play = () => {
+            if (disposed) return;
+            state.phase = 'playing';
+            runReveal(state.split?.lines ?? []);
+          };
+
+          state.split = SplitText.create(el, {
             type: 'lines',
             mask: 'lines',
             linesClass: 's-split-line',
             autoSplit: true,
             onSplit: (self) => {
+              if (disposed || !self.lines?.length) return;
+              if (state.phase === 'done') {
+                if (state.tween) state.tween.kill();
+                gsap.set(self.lines, {
+                  yPercent: 0,
+                  autoAlpha: 1,
+                  clearProps: 'transform,opacity,visibility',
+                });
+                return;
+              }
+              if (state.phase === 'playing') {
+                const progress = state.tween ? state.tween.progress() : 0;
+                runReveal(self.lines, progress);
+                return;
+              }
               gsap.set(self.lines, { yPercent: 115, autoAlpha: 0 });
             },
-          })
-        );
+          });
+
+          return state;
+        };
+
+        const heroTitleReveal = createHeroSplitReveal('.s-hero__title', {
+          duration: 0.95,
+          stagger: 0.08,
+        });
+        const heroSubReveal = createHeroSplitReveal('.s-hero__sub', {
+          duration: 0.8,
+          stagger: 0,
+        });
+        const heroAnnounceReveal = createHeroSplitReveal('.s-hero__announcement', {
+          duration: 0.8,
+          stagger: 0.05,
+        });
 
         const introTl = gsap.timeline();
         if (splashRef.current) {
@@ -276,34 +348,23 @@ export default function WeddingInvitation({ guest = null }) {
             '<'
           );
 
-        const heroTitleLines = heroSplitInstances[0]?.lines ?? [];
-        const heroSubLines = heroSplitInstances[1]?.lines ?? [];
-        const heroAnnounceLines = heroSplitInstances[2]?.lines ?? [];
-
-        if (heroTitleLines.length > 0) {
+        if (heroTitleReveal) {
           introTl.to(
-            heroTitleLines,
+            {},
             {
-              yPercent: 0,
-              autoAlpha: 1,
               duration: 0.95,
-              stagger: 0.08,
-              ease: 'editorial',
-              clearProps: 'transform,opacity,visibility',
+              onStart: heroTitleReveal.play,
             },
             '-=0.5'
           );
         }
 
-        if (heroSubLines.length > 0) {
+        if (heroSubReveal) {
           introTl.to(
-            heroSubLines,
+            {},
             {
-              yPercent: 0,
-              autoAlpha: 1,
               duration: 0.8,
-              ease: 'editorial',
-              clearProps: 'transform,opacity,visibility',
+              onStart: heroSubReveal.play,
             },
             '-=0.6'
           );
@@ -324,16 +385,12 @@ export default function WeddingInvitation({ guest = null }) {
             '-=0.55'
           );
 
-        if (heroAnnounceLines.length > 0) {
+        if (heroAnnounceReveal) {
           introTl.to(
-            heroAnnounceLines,
+            {},
             {
-              yPercent: 0,
-              autoAlpha: 1,
               duration: 0.8,
-              stagger: 0.05,
-              ease: 'editorial',
-              clearProps: 'transform,opacity,visibility',
+              onStart: heroAnnounceReveal.play,
             },
             '-=0.55'
           );
@@ -588,7 +645,13 @@ export default function WeddingInvitation({ guest = null }) {
         maskClipOnScroll('.s-penutup__copyright', '.s-penutup__footer', { y: 12, duration: 0.75 });
       }, rootRef);
 
-      return () => ctx.revert();
+      return () => {
+        disposed = true;
+        heroTitleReveal?.tween?.kill();
+        heroSubReveal?.tween?.kill();
+        heroAnnounceReveal?.tween?.kill();
+        ctx.revert();
+      };
     });
 
     // Responsive-scoped Collage parallax & Active Galeri Batch Masking

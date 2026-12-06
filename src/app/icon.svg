@@ -1,0 +1,38 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="emeraldBg" x1="6" y1="2" x2="58" y2="62" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#145C44" />
+      <stop offset="55%" stop-color="#0B3D2E" />
+      <stop offset="100%" stop-color="#06241B" />
+    </linearGradient>
+    <linearGradient id="goldLeaf" x1="26" y1="10" x2="52" y2="54" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F6DFA0" />
+      <stop offset="48%" stop-color="#D4AF37" />
+      <stop offset="100%" stop-color="#B68B22" />
+    </linearGradient>
+  </defs>
+
+  <!-- Emerald Crest Seal -->
+  <rect x="1" y="1" width="62" height="62" rx="15" fill="url(#emeraldBg)" />
+
+  <!-- Engraved Gold Inner Frame -->
+  <rect x="4.2" y="4.2" width="55.6" height="55.6" rx="11.5" stroke="url(#goldLeaf)" stroke-width="1.35" stroke-opacity="0.88" />
+
+  <!-- Monogram F (Warm Ivory) -->
+  <path
+    fill="#FDFBF7"
+    d="M12.8 15.5 H33.2 L32.7 21.3 H31.9 C31.2 18.8 29.8 17.8 27.1 17.8 H21.6 V29.6 H26.9 C28.5 29.6 29.4 29.0 29.9 27.3 H30.7 V34.1 H29.9 C29.4 32.4 28.5 31.8 26.9 31.8 H21.6 V42.8 C21.6 44.6 22.4 45.3 24.4 45.7 V46.7 H13.2 V45.7 C15.2 45.3 16.0 44.6 16.0 42.8 V19.4 C16.0 17.6 15.2 16.9 12.8 16.5 V15.5 Z"
+  />
+
+  <!-- Monogram V (Engraved Gold, Clean Interlock Gap) -->
+  <path
+    fill="url(#goldLeaf)"
+    d="M28.6 22.0 H37.4 V23.0 C35.7 23.4 35.3 24.1 36.0 26.1 L41.2 42.2 L46.2 26.2 C46.8 24.1 46.4 23.4 44.5 23.0 V22.0 H51.5 V23.0 C49.8 23.4 48.9 24.3 48.2 26.5 L40.5 50.4 H38.8 L30.9 26.2 C30.2 24.2 29.6 23.4 28.6 23.0 V22.0 Z"
+  />
+
+  <!-- Signature Hero 4-Point Sparkle -->
+  <path
+    fill="url(#goldLeaf)"
+    d="M48.5 9.2 C48.5 12.5 51.4 14.0 54.6 14.0 C51.4 14.0 48.5 15.5 48.5 18.8 C48.5 15.5 45.6 14.0 42.4 14.0 C45.6 14.0 48.5 12.5 48.5 9.2 Z"
+  />
+</svg>

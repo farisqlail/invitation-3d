@@ -1,1 +1,929 @@
-[]
+[
+  {
+    "slug": "alvian",
+    "nama": "Alvian",
+    "label": "Alvian",
+    "sumber": "Undangan Faris",
+    "kategori": "Sahabat",
+    "tipe": "Digital",
+    "catatan": "Teman Stikom"
+  },
+  {
+    "slug": "aziz",
+    "nama": "Aziz",
+    "label": "Aziz",
+    "sumber": "Undangan Faris",
+    "kategori": "Sahabat",
+    "tipe": "Digital",
+    "catatan": "Teman SMP"
+  },
+  {
+    "slug": "farhan",
+    "nama": "Farhan",
+    "label": "Farhan",
+    "sumber": "Undangan Faris",
+    "kategori": "Sahabat",
+    "tipe": "Digital",
+    "catatan": "Teman SMP"
+  },
+  {
+    "slug": "rafi",
+    "nama": "Rafi",
+    "label": "Rafi",
+    "sumber": "Undangan Faris",
+    "kategori": "Sahabat",
+    "tipe": "Digital",
+    "catatan": "Teman SMP"
+  },
+  {
+    "slug": "ibnu",
+    "nama": "Ibnu",
+    "label": "Ibnu",
+    "sumber": "Undangan Faris",
+    "kategori": "Sahabat",
+    "tipe": "Digital",
+    "catatan": "Teman Stikom"
+  },
+  {
+    "slug": "rehan",
+    "nama": "Rehan",
+    "label": "Rehan",
+    "sumber": "Undangan Faris",
+    "kategori": "Sahabat",
+    "tipe": "Digital",
+    "catatan": "Teman SMP"
+  },
+  {
+    "slug": "nashir",
+    "nama": "Nashir",
+    "label": "Nashir",
+    "sumber": "Undangan Faris",
+    "kategori": "Sahabat",
+    "tipe": "Digital",
+    "catatan": "Teman Stikom"
+  },
+  {
+    "slug": "krisna",
+    "nama": "Krisna",
+    "label": "Krisna",
+    "sumber": "Undangan Faris",
+    "kategori": "Sahabat",
+    "tipe": "Digital",
+    "catatan": "Teman Stikom"
+  },
+  {
+    "slug": "jaya",
+    "nama": "Jaya",
+    "label": "Jaya",
+    "sumber": "Undangan Faris",
+    "kategori": "Sahabat",
+    "tipe": "Digital",
+    "catatan": "Teman Stikom"
+  },
+  {
+    "slug": "dian",
+    "nama": "Dian",
+    "label": "Dian",
+    "sumber": "Undangan Faris",
+    "kategori": "Sahabat",
+    "tipe": "Digital",
+    "catatan": "Teman Stikom"
+  },
+  {
+    "slug": "intan",
+    "nama": "Intan",
+    "label": "Intan",
+    "sumber": "Undangan Faris",
+    "kategori": "Sahabat",
+    "tipe": "Digital",
+    "catatan": "Teman Stikom"
+  },
+  {
+    "slug": "titi",
+    "nama": "Titi",
+    "label": "Titi",
+    "sumber": "Undangan Faris",
+    "kategori": "Sahabat",
+    "tipe": "Digital",
+    "catatan": "Teman Stikom"
+  },
+  {
+    "slug": "aprel",
+    "nama": "Aprel",
+    "label": "Aprel",
+    "sumber": "Undangan Faris",
+    "kategori": "Sahabat",
+    "tipe": "Digital",
+    "catatan": "Teman Stikom"
+  },
+  {
+    "slug": "alta",
+    "nama": "Alta",
+    "label": "Alta",
+    "sumber": "Undangan Faris",
+    "kategori": "Sahabat",
+    "tipe": "Digital",
+    "catatan": "Teman Stikom"
+  },
+  {
+    "slug": "ikhsan",
+    "nama": "Ikhsan",
+    "label": "Ikhsan",
+    "sumber": "Undangan Faris",
+    "kategori": "Sahabat",
+    "tipe": "Digital",
+    "catatan": "Teman Stikom"
+  },
+  {
+    "slug": "danar",
+    "nama": "Danar",
+    "label": "Danar",
+    "sumber": "Undangan Faris",
+    "kategori": "Sahabat",
+    "tipe": "Digital",
+    "catatan": "Teman Stikom"
+  },
+  {
+    "slug": "nazila",
+    "nama": "Nazila",
+    "label": "Nazila",
+    "sumber": "Undangan Faris",
+    "kategori": "Sahabat",
+    "tipe": "Digital",
+    "catatan": "Teman Stikom"
+  },
+  {
+    "slug": "neo",
+    "nama": "Neo",
+    "label": "Neo",
+    "sumber": "Undangan Faris",
+    "kategori": "Sahabat",
+    "tipe": "Digital",
+    "catatan": "Teman SMP"
+  },
+  {
+    "slug": "kevin",
+    "nama": "Kevin",
+    "label": "Kevin",
+    "sumber": "Undangan Faris",
+    "kategori": "Sahabat",
+    "tipe": "Digital",
+    "catatan": "Teman Stikom"
+  },
+  {
+    "slug": "nungky",
+    "nama": "Nungky",
+    "label": "Nungky (Gocement)",
+    "sumber": "Undangan Faris",
+    "kategori": "Rekan Kerja",
+    "tipe": "Digital",
+    "catatan": "Rekan Gocement"
+  },
+  {
+    "slug": "arief-golang",
+    "nama": "Arief Golang",
+    "label": "Arief Golang (Gocement)",
+    "sumber": "Undangan Faris",
+    "kategori": "Rekan Kerja",
+    "tipe": "Digital",
+    "catatan": "Rekan Gocement"
+  },
+  {
+    "slug": "mas-fai",
+    "nama": "Mas Fai",
+    "label": "Mas Fai (Gocement)",
+    "sumber": "Undangan Faris",
+    "kategori": "Rekan Kerja",
+    "tipe": "Digital",
+    "catatan": "Rekan Gocement"
+  },
+  {
+    "slug": "benny",
+    "nama": "Benny",
+    "label": "Benny (Gocement)",
+    "sumber": "Undangan Faris",
+    "kategori": "Rekan Kerja",
+    "tipe": "Digital",
+    "catatan": "Rekan Gocement"
+  },
+  {
+    "slug": "annan",
+    "nama": "Annan",
+    "label": "Annan (Gocement)",
+    "sumber": "Undangan Faris",
+    "kategori": "Rekan Kerja",
+    "tipe": "Digital",
+    "catatan": "Rekan Gocement"
+  },
+  {
+    "slug": "jepon",
+    "nama": "Jepon",
+    "label": "Jepon (Gocement)",
+    "sumber": "Undangan Faris",
+    "kategori": "Rekan Kerja",
+    "tipe": "Digital",
+    "catatan": "Rekan Gocement"
+  },
+  {
+    "slug": "hassan",
+    "nama": "Hassan",
+    "label": "Hassan (Gocement)",
+    "sumber": "Undangan Faris",
+    "kategori": "Rekan Kerja",
+    "tipe": "Digital",
+    "catatan": "Rekan Gocement"
+  },
+  {
+    "slug": "rafi-interactive",
+    "nama": "Rafi",
+    "label": "Rafi (InterActive)",
+    "sumber": "Undangan Faris",
+    "kategori": "Rekan Kerja",
+    "tipe": "Digital",
+    "catatan": "Rekan InterActive"
+  },
+  {
+    "slug": "irul",
+    "nama": "Irul",
+    "label": "Irul (InterActive)",
+    "sumber": "Undangan Faris",
+    "kategori": "Rekan Kerja",
+    "tipe": "Digital",
+    "catatan": "Rekan InterActive"
+  },
+  {
+    "slug": "pasya",
+    "nama": "Pasya",
+    "label": "Pasya (InterActive)",
+    "sumber": "Undangan Faris",
+    "kategori": "Rekan Kerja",
+    "tipe": "Digital",
+    "catatan": "Rekan InterActive"
+  },
+  {
+    "slug": "farel",
+    "nama": "Farel",
+    "label": "Farel",
+    "sumber": "Undangan Faris",
+    "kategori": "Sahabat",
+    "tipe": "Digital",
+    "catatan": "Teman Stikom"
+  },
+  {
+    "slug": "luxman",
+    "nama": "Luxman",
+    "label": "Luxman",
+    "sumber": "Undangan Faris",
+    "kategori": "Sahabat",
+    "tipe": "Digital",
+    "catatan": "Teman Stikom"
+  },
+  {
+    "slug": "mas-gilang",
+    "nama": "Mas Gilang",
+    "label": "Mas Gilang",
+    "sumber": "Kel. Inti Vita",
+    "kategori": "Keluarga",
+    "tipe": "Digital",
+    "catatan": "Kel. Bunda (SBY)"
+  },
+  {
+    "slug": "p-tris-b-tris",
+    "nama": "P. Tris / B. Tris",
+    "label": "P. Tris / B. Tris",
+    "sumber": "Undangan Vita",
+    "kategori": "Keluarga",
+    "tipe": "Fisik + Digital",
+    "catatan": "Kel. Bunda (KDR)"
+  },
+  {
+    "slug": "mbak-puput",
+    "nama": "Mbak Puput",
+    "label": "Mbak Puput",
+    "sumber": "Kel. Inti Vita",
+    "kategori": "Keluarga",
+    "tipe": "Digital",
+    "catatan": "Kel. Bunda (SBY)"
+  },
+  {
+    "slug": "p-hari-b-mei",
+    "nama": "P. Hari / B. Mei",
+    "label": "P. Hari / B. Mei",
+    "sumber": "Undangan Vita",
+    "kategori": "Keluarga",
+    "tipe": "Fisik + Digital",
+    "catatan": "Kel. Bunda (JMBG)"
+  },
+  {
+    "slug": "mbak-laras",
+    "nama": "Mbak Laras",
+    "label": "Mbak Laras",
+    "sumber": "Kel. Inti Vita",
+    "kategori": "Keluarga",
+    "tipe": "Digital",
+    "catatan": "Kel. Bunda (SDA)"
+  },
+  {
+    "slug": "mbak-gading",
+    "nama": "Mbak Gading",
+    "label": "Mbak Gading",
+    "sumber": "Kel. Inti Vita",
+    "kategori": "Keluarga",
+    "tipe": "Digital",
+    "catatan": "Kel. Bunda (SDA)"
+  },
+  {
+    "slug": "chili",
+    "nama": "Chili",
+    "label": "Chili",
+    "sumber": "Kel. Inti Vita",
+    "kategori": "Keluarga",
+    "tipe": "Digital",
+    "catatan": "Kel. Bunda (SDA)"
+  },
+  {
+    "slug": "zidan-lilis",
+    "nama": "Zidan & Lilis",
+    "label": "Zidan & Lilis",
+    "sumber": "Kel. Inti Vita",
+    "kategori": "Keluarga",
+    "tipe": "Digital",
+    "catatan": "Kel. Bunda (SBY)"
+  },
+  {
+    "slug": "danu",
+    "nama": "Danu",
+    "label": "Danu",
+    "sumber": "Kel. Inti Vita",
+    "kategori": "Keluarga",
+    "tipe": "Digital",
+    "catatan": "Kel. Bunda (SBY)"
+  },
+  {
+    "slug": "pak-dhe-harto",
+    "nama": "Pak Dhe Harto",
+    "label": "Pak Dhe Harto",
+    "sumber": "Kel. Inti Vita",
+    "kategori": "Keluarga",
+    "tipe": "Digital",
+    "catatan": "Kel. Ayah (SMRNG)"
+  },
+  {
+    "slug": "mas-andre",
+    "nama": "Mas Andre",
+    "label": "Mas Andre",
+    "sumber": "Kel. Inti Vita",
+    "kategori": "Keluarga",
+    "tipe": "Digital",
+    "catatan": "Kel. Ayah (SMRNG)"
+  },
+  {
+    "slug": "mbak-nadia",
+    "nama": "Mbak Nadia",
+    "label": "Mbak Nadia",
+    "sumber": "Kel. Inti Vita",
+    "kategori": "Keluarga",
+    "tipe": "Digital",
+    "catatan": "Kel. Ayah (SMRNG)"
+  },
+  {
+    "slug": "pak-dhe-bag-istri",
+    "nama": "Pak Dhe Bag & Istri",
+    "label": "Pak Dhe Bag & Istri",
+    "sumber": "Kel. Inti Vita",
+    "kategori": "Keluarga",
+    "tipe": "Digital",
+    "catatan": "Kel. Ayah (NGNJK)"
+  },
+  {
+    "slug": "khoirotin-nisak-yudea-deva-nanda",
+    "nama": "Khoirotin Nisak + Yudea Deva Nanda",
+    "label": "Khoirotin Nisak + Yudea Deva Nanda",
+    "sumber": "Undangan Vita",
+    "kategori": "Sahabat",
+    "tipe": "Digital",
+    "catatan": "Teman Kuliah"
+  },
+  {
+    "slug": "venti-dwi-novitasari-m-joko",
+    "nama": "Venti Dwi Novitasari + M. Joko",
+    "label": "Venti Dwi Novitasari + M. Joko",
+    "sumber": "Undangan Vita",
+    "kategori": "Sahabat",
+    "tipe": "Digital",
+    "catatan": "Teman Kuliah"
+  },
+  {
+    "slug": "ayu-wakhidatul-setiawan-efendi",
+    "nama": "Ayu Wakhidatul + Setiawan Efendi",
+    "label": "Ayu Wakhidatul + Setiawan Efendi",
+    "sumber": "Undangan Vita",
+    "kategori": "Sahabat",
+    "tipe": "Digital",
+    "catatan": "Teman Kuliah"
+  },
+  {
+    "slug": "syabila-nanda-nurlisa",
+    "nama": "Syabila Nanda Nurlisa",
+    "label": "Syabila Nanda Nurlisa",
+    "sumber": "Undangan Vita",
+    "kategori": "Sahabat",
+    "tipe": "Digital",
+    "catatan": "Teman Kuliah"
+  },
+  {
+    "slug": "nurista-yuka-widia-sari",
+    "nama": "Nurista Yuka Widia Sari",
+    "label": "Nurista Yuka Widia Sari",
+    "sumber": "Undangan Vita",
+    "kategori": "Sahabat",
+    "tipe": "Digital",
+    "catatan": "Teman Kuliah"
+  },
+  {
+    "slug": "rizka-rachmawati-ahsan-afriza",
+    "nama": "Rizka Rachmawati + Ahsan Afriza",
+    "label": "Rizka Rachmawati + Ahsan Afriza",
+    "sumber": "Undangan Vita",
+    "kategori": "Sahabat",
+    "tipe": "Digital",
+    "catatan": "Teman Kuliah"
+  },
+  {
+    "slug": "arvika-andriani-maulana-putri-ilham-h-p",
+    "nama": "Arvika Andriani Maulana Putri + Ilham H.P",
+    "label": "Arvika Andriani Maulana Putri + Ilham H.P",
+    "sumber": "Undangan Vita",
+    "kategori": "Sahabat",
+    "tipe": "Digital",
+    "catatan": "Teman Kuliah"
+  },
+  {
+    "slug": "yola-mershavianty-alzahri",
+    "nama": "Yola Mershavianty Alzahri",
+    "label": "Yola Mershavianty Alzahri",
+    "sumber": "Undangan Vita",
+    "kategori": "Sahabat",
+    "tipe": "Digital",
+    "catatan": "Teman Kuliah"
+  },
+  {
+    "slug": "desi-nur-saida",
+    "nama": "Desi Nur Saida",
+    "label": "Desi Nur Saida",
+    "sumber": "Undangan Vita",
+    "kategori": "Sahabat",
+    "tipe": "Digital",
+    "catatan": "Teman Kuliah"
+  },
+  {
+    "slug": "amanda-seftia-andini",
+    "nama": "Amanda Seftia Andini",
+    "label": "Amanda Seftia Andini",
+    "sumber": "Undangan Vita",
+    "kategori": "Sahabat",
+    "tipe": "Digital",
+    "catatan": "Teman Kuliah"
+  },
+  {
+    "slug": "amalia-rizka",
+    "nama": "Amalia Rizka",
+    "label": "Amalia Rizka",
+    "sumber": "Undangan Vita",
+    "kategori": "Sahabat",
+    "tipe": "Digital",
+    "catatan": "Teman Kuliah"
+  },
+  {
+    "slug": "andini-putri-ardelia",
+    "nama": "Andini Putri Ardelia",
+    "label": "Andini Putri Ardelia",
+    "sumber": "Undangan Vita",
+    "kategori": "Sahabat",
+    "tipe": "Digital",
+    "catatan": "Teman Kuliah"
+  },
+  {
+    "slug": "anggi-verna-rahmaida",
+    "nama": "Anggi Verna Rahmaida",
+    "label": "Anggi Verna Rahmaida",
+    "sumber": "Undangan Vita",
+    "kategori": "Sahabat",
+    "tipe": "Digital",
+    "catatan": "Teman Kuliah"
+  },
+  {
+    "slug": "aza-infira-khifafa",
+    "nama": "Aza Infira Khifafa",
+    "label": "Aza Infira Khifafa",
+    "sumber": "Undangan Vita",
+    "kategori": "Sahabat",
+    "tipe": "Digital",
+    "catatan": "Teman Kuliah"
+  },
+  {
+    "slug": "annisa-nurul-pebrianti-aca",
+    "nama": "Annisa Nurul Pebrianti (Aca)",
+    "label": "Annisa Nurul Pebrianti (Aca)",
+    "sumber": "Undangan Vita",
+    "kategori": "Sahabat",
+    "tipe": "Digital",
+    "catatan": "Teman Kuliah"
+  },
+  {
+    "slug": "adjie-maulana-zein-syahputra",
+    "nama": "Adjie Maulana Zein Syahputra",
+    "label": "Adjie Maulana Zein Syahputra",
+    "sumber": "Undangan Vita",
+    "kategori": "Sahabat",
+    "tipe": "Digital",
+    "catatan": "Teman Kuliah"
+  },
+  {
+    "slug": "mah-fudhin",
+    "nama": "Mah Fudhin",
+    "label": "Mah Fudhin",
+    "sumber": "Undangan Vita",
+    "kategori": "Sahabat",
+    "tipe": "Digital",
+    "catatan": "Teman Kuliah"
+  },
+  {
+    "slug": "bahij-naufal-qinthara-achmad",
+    "nama": "Bahij Naufal Qinthara Achmad",
+    "label": "Bahij Naufal Qinthara Achmad",
+    "sumber": "Undangan Vita",
+    "kategori": "Sahabat",
+    "tipe": "Digital",
+    "catatan": "Teman Kuliah"
+  },
+  {
+    "slug": "dandi-arya-saputra",
+    "nama": "Dandi Arya Saputra",
+    "label": "Dandi Arya Saputra",
+    "sumber": "Undangan Vita",
+    "kategori": "Sahabat",
+    "tipe": "Digital",
+    "catatan": "Teman Kuliah"
+  },
+  {
+    "slug": "moh-chafit-safa-atur-rohman",
+    "nama": "Moh Chafit Safa'atur Rohman",
+    "label": "Moh Chafit Safa'atur Rohman",
+    "sumber": "Undangan Vita",
+    "kategori": "Sahabat",
+    "tipe": "Digital",
+    "catatan": "Teman Kuliah"
+  },
+  {
+    "slug": "catur-christian-putra-hadyanto",
+    "nama": "Catur Christian Putra Hadyanto",
+    "label": "Catur Christian Putra Hadyanto",
+    "sumber": "Undangan Vita",
+    "kategori": "Sahabat",
+    "tipe": "Digital",
+    "catatan": "Teman Kuliah"
+  },
+  {
+    "slug": "shoulton-arieffudin-mahfudzy",
+    "nama": "Shoulton Arieffudin Mahfudzy",
+    "label": "Shoulton Arieffudin Mahfudzy",
+    "sumber": "Undangan Vita",
+    "kategori": "Sahabat",
+    "tipe": "Digital",
+    "catatan": "Teman Kuliah"
+  },
+  {
+    "slug": "alvina-damayanti-bima-tri-a",
+    "nama": "Alvina Damayanti + Bima Tri A",
+    "label": "Alvina Damayanti + Bima Tri A",
+    "sumber": "Undangan Vita",
+    "kategori": "Sahabat",
+    "tipe": "Digital",
+    "catatan": "Teman SMA"
+  },
+  {
+    "slug": "amanda-pitaloka-titan",
+    "nama": "Amanda Pitaloka + Titan",
+    "label": "Amanda Pitaloka + Titan",
+    "sumber": "Undangan Vita",
+    "kategori": "Sahabat",
+    "tipe": "Digital",
+    "catatan": "Teman SMA"
+  },
+  {
+    "slug": "chintya-dea",
+    "nama": "Chintya Dea",
+    "label": "Chintya Dea",
+    "sumber": "Undangan Vita",
+    "kategori": "Sahabat",
+    "tipe": "Digital",
+    "catatan": "Teman SMA"
+  },
+  {
+    "slug": "ranni-endriana",
+    "nama": "Ranni Endriana",
+    "label": "Ranni Endriana",
+    "sumber": "Undangan Vita",
+    "kategori": "Sahabat",
+    "tipe": "Digital",
+    "catatan": "Teman SMA"
+  },
+  {
+    "slug": "rindu-putri",
+    "nama": "Rindu Putri",
+    "label": "Rindu Putri",
+    "sumber": "Undangan Vita",
+    "kategori": "Sahabat",
+    "tipe": "Digital",
+    "catatan": "Teman SMA"
+  },
+  {
+    "slug": "nurul-febriyanti",
+    "nama": "Nurul Febriyanti",
+    "label": "Nurul Febriyanti",
+    "sumber": "Undangan Vita",
+    "kategori": "Sahabat",
+    "tipe": "Digital",
+    "catatan": "Teman SMA"
+  },
+  {
+    "slug": "monik-permata",
+    "nama": "Monik Permata",
+    "label": "Monik Permata",
+    "sumber": "Undangan Vita",
+    "kategori": "Sahabat",
+    "tipe": "Digital",
+    "catatan": "Teman SMA"
+  },
+  {
+    "slug": "bintang-alifian",
+    "nama": "Bintang Alifian",
+    "label": "Bintang Alifian",
+    "sumber": "Undangan Vita",
+    "kategori": "Sahabat",
+    "tipe": "Digital",
+    "catatan": "Teman SMA"
+  },
+  {
+    "slug": "rafi-putra-indiarto",
+    "nama": "Rafi Putra Indiarto",
+    "label": "Rafi Putra Indiarto",
+    "sumber": "Undangan Vita",
+    "kategori": "Sahabat",
+    "tipe": "Digital",
+    "catatan": "Teman SMA"
+  },
+  {
+    "slug": "nanda-cahya",
+    "nama": "Nanda Cahya",
+    "label": "Nanda Cahya",
+    "sumber": "Undangan Vita",
+    "kategori": "Sahabat",
+    "tipe": "Digital",
+    "catatan": "Teman SMA"
+  },
+  {
+    "slug": "gigih-haryo-bimantoro",
+    "nama": "Gigih Haryo Bimantoro",
+    "label": "Gigih Haryo Bimantoro",
+    "sumber": "Undangan Vita",
+    "kategori": "Sahabat",
+    "tipe": "Digital",
+    "catatan": "Teman SMA"
+  },
+  {
+    "slug": "abin",
+    "nama": "Abin",
+    "label": "Abin",
+    "sumber": "Undangan Vita",
+    "kategori": "Sahabat",
+    "tipe": "Digital",
+    "catatan": "Teman SMA"
+  },
+  {
+    "slug": "dito-dwi",
+    "nama": "Dito Dwi",
+    "label": "Dito Dwi",
+    "sumber": "Undangan Vita",
+    "kategori": "Sahabat",
+    "tipe": "Digital",
+    "catatan": "Teman SMA"
+  },
+  {
+    "slug": "ahnaf-seftya",
+    "nama": "Ahnaf Seftya",
+    "label": "Ahnaf Seftya",
+    "sumber": "Undangan Vita",
+    "kategori": "Sahabat",
+    "tipe": "Digital",
+    "catatan": "Teman SMA"
+  },
+  {
+    "slug": "fawwaz-firmansyah",
+    "nama": "Fawwaz Firmansyah",
+    "label": "Fawwaz Firmansyah",
+    "sumber": "Undangan Vita",
+    "kategori": "Sahabat",
+    "tipe": "Digital",
+    "catatan": "Teman SMA"
+  },
+  {
+    "slug": "boma-dwi-a",
+    "nama": "Boma Dwi A",
+    "label": "Boma Dwi A",
+    "sumber": "Undangan Vita",
+    "kategori": "Sahabat",
+    "tipe": "Digital",
+    "catatan": "Teman SMA"
+  },
+  {
+    "slug": "anggita-pramulia",
+    "nama": "Anggita Pramulia",
+    "label": "Anggita pramulia",
+    "sumber": "Undangan Vita",
+    "kategori": "Sahabat",
+    "tipe": "Digital",
+    "catatan": "Teman SMA"
+  },
+  {
+    "slug": "fitro-dwi-kurniawan",
+    "nama": "Fitro Dwi Kurniawan",
+    "label": "Fitro Dwi Kurniawan",
+    "sumber": "Undangan Vita",
+    "kategori": "Sahabat",
+    "tipe": "Digital",
+    "catatan": "Teman SMP"
+  },
+  {
+    "slug": "tryana-nur-rahmadani",
+    "nama": "Tryana Nur Rahmadani",
+    "label": "Tryana Nur Rahmadani",
+    "sumber": "Undangan Vita",
+    "kategori": "Sahabat",
+    "tipe": "Digital",
+    "catatan": "Teman SMP"
+  },
+  {
+    "slug": "anggelita-sadila-putri",
+    "nama": "Anggelita Sadila Putri",
+    "label": "Anggelita Sadila Putri",
+    "sumber": "Undangan Vita",
+    "kategori": "Sahabat",
+    "tipe": "Digital",
+    "catatan": "Teman SMP"
+  },
+  {
+    "slug": "ahcmah-rosyid-aryanto",
+    "nama": "Ahcmah Rosyid Aryanto",
+    "label": "Ahcmah Rosyid Aryanto",
+    "sumber": "Undangan Vita",
+    "kategori": "Sahabat",
+    "tipe": "Digital",
+    "catatan": "Teman SMP"
+  },
+  {
+    "slug": "rahmi-ratih-purnawati",
+    "nama": "Rahmi Ratih Purnawati",
+    "label": "Rahmi Ratih Purnawati",
+    "sumber": "Undangan Vita",
+    "kategori": "Sahabat",
+    "tipe": "Digital",
+    "catatan": "Teman SMP"
+  },
+  {
+    "slug": "putri-rosalia",
+    "nama": "Putri Rosalia",
+    "label": "Putri Rosalia",
+    "sumber": "Undangan Vita",
+    "kategori": "Sahabat",
+    "tipe": "Digital",
+    "catatan": "Teman SMP"
+  },
+  {
+    "slug": "ekna-grace",
+    "nama": "Ekna Grace",
+    "label": "Ekna Grace",
+    "sumber": "Undangan Vita",
+    "kategori": "Sahabat",
+    "tipe": "Digital",
+    "catatan": "Teman SMP"
+  },
+  {
+    "slug": "haikal-mayer",
+    "nama": "Haikal Mayer",
+    "label": "Haikal Mayer",
+    "sumber": "Undangan Vita",
+    "kategori": "Sahabat",
+    "tipe": "Digital",
+    "catatan": "Teman SMP"
+  },
+  {
+    "slug": "siwi-widura-yuwana",
+    "nama": "Siwi Widura Yuwana",
+    "label": "Siwi Widura Yuwana (SMP)",
+    "sumber": "Undangan Vita",
+    "kategori": "Sahabat",
+    "tipe": "Digital",
+    "catatan": "Teman SMP"
+  },
+  {
+    "slug": "anggi",
+    "nama": "Anggi",
+    "label": "Anggi (SMP)",
+    "sumber": "Undangan Vita",
+    "kategori": "Sahabat",
+    "tipe": "Digital",
+    "catatan": "Teman SMP"
+  },
+  {
+    "slug": "diajeng",
+    "nama": "Diajeng",
+    "label": "Diajeng (SMP)",
+    "sumber": "Undangan Vita",
+    "kategori": "Sahabat",
+    "tipe": "Digital",
+    "catatan": "Teman SMP"
+  },
+  {
+    "slug": "avina-adela",
+    "nama": "Avina Adela",
+    "label": "Avina Adela",
+    "sumber": "Undangan Vita",
+    "kategori": "Sahabat",
+    "tipe": "Digital",
+    "catatan": "Teman Kecil"
+  },
+  {
+    "slug": "garini-kintan-hadina-lintang",
+    "nama": "Garini Kintan Hadina + Lintang",
+    "label": "Garini Kintan Hadina + Lintang",
+    "sumber": "Undangan Vita",
+    "kategori": "Sahabat",
+    "tipe": "Digital",
+    "catatan": "Teman Kecil"
+  },
+  {
+    "slug": "athiyya-azzahra-adil",
+    "nama": "Athiyya Azzahra & Adil",
+    "label": "Athiyya Azzahra & Adil",
+    "sumber": "Undangan Vita",
+    "kategori": "Sahabat",
+    "tipe": "Digital",
+    "catatan": "Teman Kecil"
+  },
+  {
+    "slug": "caca",
+    "nama": "Caca",
+    "label": "Caca",
+    "sumber": "Undangan Vita",
+    "kategori": "Sahabat",
+    "tipe": "Digital",
+    "catatan": "Teman Kecil"
+  },
+  {
+    "slug": "ica",
+    "nama": "Ica",
+    "label": "Ica",
+    "sumber": "Undangan Vita",
+    "kategori": "Sahabat",
+    "tipe": "Digital",
+    "catatan": "Teman Kecil"
+  },
+  {
+    "slug": "zahra",
+    "nama": "Zahra",
+    "label": "Zahra",
+    "sumber": "Undangan Vita",
+    "kategori": "Sahabat",
+    "tipe": "Digital",
+    "catatan": "Teman Kecil"
+  },
+  {
+    "slug": "nadia",
+    "nama": "Nadia",
+    "label": "Nadia",
+    "sumber": "Undangan Vita",
+    "kategori": "Sahabat",
+    "tipe": "Digital",
+    "catatan": "Teman Kecil"
+  },
+  {
+    "slug": "ciaa",
+    "nama": "Ciaa",
+    "label": "Ciaa",
+    "sumber": "Undangan Vita",
+    "kategori": "Sahabat",
+    "tipe": "Digital",
+    "catatan": "Teman Rosblok"
+  },
+  {
+    "slug": "safira-vio",
+    "nama": "Safira + Vio",
+    "label": "Safira + Vio",
+    "sumber": "Undangan Vita",
+    "kategori": "Sahabat",
+    "tipe": "Digital",
+    "catatan": "Teman Rosblok"
+  }
+]

@@ -24,7 +24,7 @@ function downloadFile(content, filename, mimeType) {
 
 export default function ShareGuestsClient({
   guests: initialGuests = [],
-  defaultOrigin = 'http://localhost:3000',
+  defaultOrigin = 'https://farisvita.space',
 }) {
   const [guests, setGuests] = useState(initialGuests);
   const [uploadedFileName, setUploadedFileName] = useState('');
@@ -36,7 +36,12 @@ export default function ShareGuestsClient({
   const fileInputRef = useRef(null);
 
   useEffect(() => {
-    if (typeof window !== 'undefined' && window.location?.origin) {
+    if (
+      typeof window !== 'undefined' &&
+      window.location?.origin &&
+      window.location.hostname !== 'localhost' &&
+      window.location.hostname !== '127.0.0.1'
+    ) {
       setOrigin(window.location.origin);
     }
   }, []);
@@ -44,10 +49,10 @@ export default function ShareGuestsClient({
   const filteredGuests = useMemo(() => {
     const query = search.trim().toLowerCase();
     if (!query) return guests;
-    return guests.filter(
-      (guest) =>
-        guest.nama.toLowerCase().includes(query) ||
-        guest.slug.toLowerCase().includes(query)
+    return guests.filter((guest) =>
+      [guest.nama, guest.label, guest.slug, guest.sumber, guest.kategori, guest.catatan]
+        .filter(Boolean)
+        .some((field) => field.toLowerCase().includes(query))
     );
   }, [guests, search]);
 
@@ -186,7 +191,7 @@ export default function ShareGuestsClient({
 
           {uploadedFileName && (
             <p className="s-kirim-hint">
-              Agar tautan <code>/u/...</code> aktif saat dibuka tamu, simpan hasil <strong>Download guests.json</strong> ke <code>src/data/guests.json</code> lalu build/deploy ulang (atau jalankan <code>npm run import:guests</code>).
+              Agar tautan <code>/...</code> aktif saat dibuka tamu, simpan hasil <strong>Download guests.json</strong> ke <code>src/data/guests.json</code> lalu build/deploy ulang (atau jalankan <code>npm run import:guests</code>).
             </p>
           )}
         </section>
@@ -264,7 +269,20 @@ export default function ShareGuestsClient({
                   return (
                     <article key={guest.slug} className="s-kirim-card">
                       <div className="s-kirim-card__info">
-                        <h2 className="s-kirim-card__name">{guest.nama}</h2>
+                        {(guest.sumber || guest.kategori || guest.tipe) && (
+                          <div className="s-kirim-card__top">
+                            {guest.sumber && (
+                              <span className="s-kirim-card__badge">{guest.sumber}</span>
+                            )}
+                            {guest.kategori && (
+                              <span className="s-kirim-card__badge">{guest.kategori}</span>
+                            )}
+                            {guest.tipe && (
+                              <span className="s-kirim-card__badge">{guest.tipe}</span>
+                            )}
+                          </div>
+                        )}
+                        <h2 className="s-kirim-card__name">{guest.label || guest.nama}</h2>
                         <p className="s-kirim-card__url">{link}</p>
                       </div>
 
@@ -292,7 +310,7 @@ export default function ShareGuestsClient({
                           Kirim WA
                         </a>
                         <Link
-                          href={`/u/${encodeURIComponent(guest.slug)}`}
+                          href={`/${encodeURIComponent(guest.slug)}`}
                           target="_blank"
                           className="s-kirim-btn s-kirim-btn--link"
                         >

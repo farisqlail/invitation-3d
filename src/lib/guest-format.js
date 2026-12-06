@@ -155,8 +155,8 @@ export function extractGuestsFromRows(rows) {
  * Build the locked invitation URL for a guest slug.
  */
 export function buildWeddingInvitationLink(origin, slug) {
-  const base = (origin || 'http://localhost:3000').replace(/\/+$/, '');
-  return `${base}/u/${encodeURIComponent(slug)}`;
+  const base = (origin || 'https://farisvita.space').replace(/\/+$/, '');
+  return `${base}/${encodeURIComponent(slug)}`;
 }
 
 /**

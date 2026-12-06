@@ -20,7 +20,7 @@ const OUTPUT_DIR = path.join(ROOT_DIR, 'data');
 
 function parseArgs(argv) {
   let inputFile = null;
-  let siteUrl = process.env.NEXT_PUBLIC_SITE_URL || process.env.SITE_URL || 'http://localhost:3000';
+  let siteUrl = process.env.NEXT_PUBLIC_SITE_URL || process.env.SITE_URL || 'https://farisvita.space';
 
   for (const arg of argv) {
     if (arg.startsWith('--url=')) {

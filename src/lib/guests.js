@@ -19,6 +19,11 @@ for (const entry of guestsList) {
     guestBySlugMap.set(entry.slug.trim().toLowerCase(), {
       slug: entry.slug.trim(),
       nama: entry.nama.trim(),
+      label: typeof entry.label === 'string' ? entry.label.trim() : entry.nama.trim(),
+      sumber: typeof entry.sumber === 'string' ? entry.sumber.trim() : '',
+      kategori: typeof entry.kategori === 'string' ? entry.kategori.trim() : '',
+      tipe: typeof entry.tipe === 'string' ? entry.tipe.trim() : 'Digital',
+      catatan: typeof entry.catatan === 'string' ? entry.catatan.trim() : '',
     });
   }
 }
@@ -55,7 +60,7 @@ export function getSiteUrl() {
       ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
       : null,
     process.env.VERCEL_URL ? `https://${process.env.VERCEL_URL}` : null,
-    'http://localhost:3000',
+    'https://farisvita.space',
   ];
 
   for (const candidate of candidates) {
@@ -69,5 +74,5 @@ export function getSiteUrl() {
     }
   }
 
-  return new URL('http://localhost:3000');
+  return new URL('https://farisvita.space');
 }
