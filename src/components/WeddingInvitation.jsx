@@ -701,7 +701,11 @@ export default function WeddingInvitation({ guest = null }) {
 
   // Smooth lightbox modal + slide image mask transition
   useEffect(() => {
-    ScrollSmoother.get()?.paused(lightboxIndex !== null);
+    const smoother = ScrollSmoother.get();
+    smoother?.paused(lightboxIndex !== null);
+    if (!smoother) {
+      document.body.style.overflow = lightboxIndex !== null ? 'hidden' : '';
+    }
     if (lightboxIndex === null) {
       wasLightboxOpenRef.current = false;
       return;
@@ -1338,7 +1342,7 @@ export default function WeddingInvitation({ guest = null }) {
                 <p className="s-mempelai__fullname">Ardina Vita Rika Pratiwi</p>
                 <div className="s-mempelai__parents">
                   <p>Putri dari Bapak Hariyanto</p>
-                  <p>&amp; Ibu Retno Soelistyowati</p>
+                  <p>&amp; Ibu Retno</p>
                 </div>
                 <span className="s-gold-rule" aria-hidden="true" />
                 <p className="s-mempelai__desc">
@@ -1382,8 +1386,8 @@ export default function WeddingInvitation({ guest = null }) {
               <div className="s-mempelai__details">
                 <p className="s-mempelai__fullname">Faris Rizqilail</p>
                 <div className="s-mempelai__parents">
-                  <p>Putra kedua dari Bapak Dadang Indarto</p>
-                  <p>&amp; Ibu Agustin Sulistyorini</p>
+                  <p>Putra kedua dari Bapak Dadang</p>
+                  <p>&amp; Ibu Agustin</p>
                 </div>
                 <span className="s-gold-rule" aria-hidden="true" />
                 <p className="s-mempelai__desc">

@@ -10,6 +10,7 @@ let pluginsRegistered = false;
 export function ensureGsapPlugins() {
   if (typeof window === 'undefined' || pluginsRegistered) return;
   gsap.registerPlugin(ScrollTrigger, ScrollSmoother, ScrollToPlugin, CustomEase, SplitText);
+  ScrollTrigger.config({ ignoreMobileResize: true });
   if (!CustomEase.get('editorial')) {
     CustomEase.create('editorial', '0.22, 1, 0.36, 1');
   }
@@ -20,13 +21,22 @@ export function createSmoothScroller({ wrapper, content, onUpdate } = {}) {
   ensureGsapPlugins();
   if (!wrapper || !content) return null;
 
+  const isTouchDevice =
+    ScrollTrigger.isTouch === 1 ||
+    (typeof window !== 'undefined' && window.matchMedia('(pointer: coarse)').matches);
+
+  // Gunakan scroll native compositor di layar sentuh/mobile agar bebas lag
+  if (isTouchDevice) {
+    return null;
+  }
+
   return ScrollSmoother.create({
     wrapper,
     content,
-    smooth: 2.6,
-    speed: 0.42,
+    smooth: 3.1,
+    speed: 0.38,
     ease: 'power2.out',
-    smoothTouch: 1.4,
+    smoothTouch: 0,
     effects: false,
     normalizeScroll: false,
     onUpdate,
@@ -128,9 +138,10 @@ export function maskPhotoOnScroll(target, triggerEl, opts = {}) {
     if (innerImg) {
       tl.fromTo(
         innerImg,
-        { scale: opts.scaleFrom ?? 1.09, willChange: 'transform' },
+        { scale: opts.scaleFrom ?? 1.09, force3D: true, willChange: 'transform' },
         {
           scale: 1,
+          force3D: true,
           duration: duration + 0.15,
           delay,
           ease: 'editorial',
@@ -189,6 +200,7 @@ export function maskPhotosBatch(selector, opts = {}) {
     if (imgs.length > 0) {
       gsap.to(imgs, {
         scale: 1,
+        force3D: true,
         duration: (opts.duration ?? 0.95) + 0.15,
         stagger: opts.stagger ?? 0.055,
         ease: 'editorial',
@@ -250,10 +262,11 @@ export function maskTextLinesOnScroll(selector, opts = {}) {
         const tl = gsap.timeline({ paused: true });
         tl.fromTo(
           self.lines,
-          { yPercent: 115, autoAlpha: 0, willChange: 'transform, opacity' },
+          { yPercent: 115, autoAlpha: 0, force3D: true, willChange: 'transform, opacity' },
           {
             yPercent: 0,
             autoAlpha: 1,
+            force3D: true,
             duration: opts.duration ?? 0.85,
             delay: baseDelay,
             stagger: opts.stagger ?? 0.065,

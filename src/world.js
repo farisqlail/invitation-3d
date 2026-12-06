@@ -1076,10 +1076,10 @@ export class GardenWorld {
         lines: [
           { text: 'THE BRIDE & GROOM', font: '500 28px monospace', color: '#f3c677', lineHeight: 58 },
           { text: 'Faris Rizqilail', font: 'italic 600 50px Georgia, serif', color: '#ffffff', lineHeight: 52 },
-          { text: 'Putra kedua Bapak Dadang Indarto & Ibu Agustin Sulistyorini', font: '400 27px sans-serif', color: '#f5e3be', lineHeight: 66 },
+          { text: 'Putra kedua Bapak Dadang & Ibu Agustin', font: '400 27px sans-serif', color: '#f5e3be', lineHeight: 66 },
           { text: '&', font: 'italic 400 44px Georgia, serif', color: '#f3c677', lineHeight: 58 },
           { text: 'Ardina Vita Rika Pratiwi', font: 'italic 600 50px Georgia, serif', color: '#ffffff', lineHeight: 52 },
-          { text: 'Putri dari Bapak Hariyanto dan Ibu Retno Soelistyowati', font: '400 27px sans-serif', color: '#f5e3be', lineHeight: 50 }
+          { text: 'Putri dari Bapak Hariyanto dan Ibu Retno', font: '400 27px sans-serif', color: '#f5e3be', lineHeight: 50 }
         ]
       },
       {

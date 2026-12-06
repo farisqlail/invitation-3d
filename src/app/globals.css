@@ -89,7 +89,7 @@ svg {
 
 .s-eyebrow {
   font-family: var(--s-font-sans);
-  font-size: 12px;
+  font-size: 13.5px;
   font-weight: 500;
   line-height: normal;
   letter-spacing: 3.36px;
@@ -146,7 +146,6 @@ svg {
   display: flex;
   flex-direction: column;
   align-items: center;
-  will-change: transform;
 }
 
 /* ==========================================
@@ -186,7 +185,7 @@ svg {
 
 .s-splash__guest-label {
   font-family: var(--s-font-sans);
-  font-size: 11px;
+  font-size: 13px;
   letter-spacing: 0.16em;
   text-transform: uppercase;
   color: var(--s-color-teak);
@@ -214,14 +213,14 @@ svg {
   gap: 10px;
   padding: 10px 18px 10px 16px;
   border-radius: 999px;
-  background: rgba(11, 61, 46, 0.9);
+  background: rgba(11, 61, 46, 0.92);
   backdrop-filter: blur(8px);
   border: 1px solid rgba(212, 175, 55, 0.5);
   color: var(--s-color-ivory);
   font-family: var(--s-font-sans);
-  font-size: 11px;
+  font-size: 13px;
   font-weight: 500;
-  letter-spacing: 2px;
+  letter-spacing: 1.8px;
   text-transform: uppercase;
   cursor: pointer;
   box-shadow: 0 10px 28px rgba(2, 21, 14, 0.28);
@@ -364,7 +363,7 @@ svg {
   align-items: center;
   gap: 36px;
   font-family: var(--s-font-sans);
-  font-size: 14px;
+  font-size: 15px;
   font-weight: 400;
   line-height: normal;
   color: var(--s-color-ivory);
@@ -427,7 +426,7 @@ svg {
 
 .s-hero__audio-label {
   font-family: var(--s-font-sans);
-  font-size: 12px;
+  font-size: 13px;
   font-weight: 500;
   letter-spacing: 2.16px;
   line-height: normal;
@@ -478,7 +477,7 @@ svg {
   border: none;
   background: transparent;
   font-family: var(--s-font-sans);
-  font-size: 14px;
+  font-size: 15px;
   color: var(--s-color-ivory);
   cursor: pointer;
   transition: background 180ms ease, color 180ms ease;
@@ -551,7 +550,7 @@ svg {
 .s-hero__meta {
   margin-top: 16px;
   font-family: var(--s-font-sans);
-  font-size: 13px;
+  font-size: 14.5px;
   font-weight: 500;
   line-height: normal;
   letter-spacing: 3.64px;
@@ -564,7 +563,7 @@ svg {
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  padding: 7px 16px;
+  padding: 8px 18px;
   border-radius: 999px;
   background: rgba(18, 85, 63, 0.72);
   backdrop-filter: blur(8px);
@@ -574,7 +573,7 @@ svg {
 
 .s-hero__guest-pill span {
   font-family: var(--s-font-sans);
-  font-size: 10px;
+  font-size: 12px;
   letter-spacing: 0.14em;
   text-transform: uppercase;
   color: var(--s-color-beige);
@@ -582,7 +581,7 @@ svg {
 
 .s-hero__guest-pill strong {
   font-family: var(--s-font-serif);
-  font-size: 17px;
+  font-size: 18px;
   font-weight: 500;
   color: var(--s-color-ivory);
 }
@@ -645,7 +644,7 @@ svg {
 
 .s-hero__slide-count {
   font-family: var(--s-font-sans);
-  font-size: 12px;
+  font-size: 13.5px;
   font-weight: 500;
   letter-spacing: 1.92px;
   color: var(--s-color-ivory);
@@ -675,11 +674,11 @@ svg {
 
 .s-hero__announcement {
   font-family: var(--s-font-sans);
-  font-size: 14px;
+  font-size: 16px;
   font-weight: 400;
-  line-height: 1.65;
+  line-height: 1.7;
   color: var(--s-color-ivory);
-  opacity: 0.92;
+  opacity: 0.94;
 }
 
 .s-hero__arsip-card {
@@ -739,9 +738,9 @@ svg {
 
 .s-hero__arsip-sub {
   font-family: var(--s-font-mincho);
-  font-size: 14px;
+  font-size: 15.5px;
   font-weight: 400;
-  line-height: 1.4;
+  line-height: 1.45;
   color: var(--s-color-ivory);
 }
 
@@ -832,7 +831,7 @@ svg {
 
 .s-sambutan__guest-label {
   font-family: var(--s-font-sans);
-  font-size: 11px;
+  font-size: 13px;
   font-weight: 500;
   letter-spacing: 2.2px;
   text-transform: uppercase;
@@ -858,9 +857,9 @@ svg {
   z-index: 1;
   width: 100%;
   font-family: var(--s-font-mincho);
-  font-size: 17px;
+  font-size: 19px;
   font-weight: 400;
-  line-height: 38px;
+  line-height: 1.9;
   color: var(--s-color-emerald-dark);
 }
 
@@ -873,7 +872,7 @@ svg {
 }
 
 .s-sambutan__jawa {
-  font-size: 15px;
+  font-size: 17px;
   font-weight: 400;
   line-height: 1.85;
   letter-spacing: 0.3px;
@@ -1033,7 +1032,7 @@ svg {
 
 .s-mempelai__fullname {
   font-family: var(--s-font-mincho);
-  font-size: 19px;
+  font-size: 21px;
   font-weight: 500;
   line-height: normal;
   color: var(--s-color-emerald-dark);
@@ -1041,7 +1040,7 @@ svg {
 
 .s-mempelai__parents {
   font-family: var(--s-font-mincho);
-  font-size: 15px;
+  font-size: 17px;
   font-weight: 400;
   line-height: 1.8;
   color: var(--s-color-emerald);
@@ -1049,7 +1048,7 @@ svg {
 
 .s-mempelai__desc {
   font-family: var(--s-font-mincho);
-  font-size: 15px;
+  font-size: 17px;
   font-weight: 400;
   line-height: 1.9;
   color: var(--s-color-emerald);
@@ -1186,11 +1185,11 @@ svg {
 .s-acara__note {
   max-width: 760px;
   font-family: var(--s-font-mincho);
-  font-size: 15px;
+  font-size: 17px;
   font-weight: 400;
-  line-height: 1.75;
+  line-height: 1.8;
   color: var(--s-color-beige);
-  opacity: 0.9;
+  opacity: 0.92;
 }
 
 .s-acara__lokasi {
@@ -1256,18 +1255,18 @@ svg {
 
 .s-acara__address {
   font-family: var(--s-font-mincho);
-  font-size: 15px;
+  font-size: 17px;
   font-weight: 400;
-  line-height: 1.75;
+  line-height: 1.8;
   color: var(--s-color-beige);
-  opacity: 0.85;
+  opacity: 0.9;
 }
 
 .s-acara__access {
   font-family: var(--s-font-mincho);
-  font-size: 15px;
+  font-size: 17px;
   font-weight: 400;
-  line-height: 1.75;
+  line-height: 1.8;
   color: var(--s-color-ivory);
 }
 
@@ -1362,7 +1361,7 @@ svg {
 
 .s-galeri__intro-text {
   font-family: var(--s-font-mincho);
-  font-size: 15px;
+  font-size: 17px;
   font-weight: 400;
   line-height: 1.8;
   color: var(--s-color-emerald);
@@ -1528,7 +1527,7 @@ svg {
 
 .s-galeri__cta-label {
   font-family: var(--s-font-sans);
-  font-size: 13px;
+  font-size: 14px;
   font-weight: 500;
   letter-spacing: 2.6px;
   text-transform: uppercase;
@@ -1547,7 +1546,7 @@ svg {
   border-radius: 999px;
   background-color: var(--s-color-emerald-dark);
   font-family: var(--s-font-sans);
-  font-size: 12px;
+  font-size: 13px;
   font-weight: 500;
   letter-spacing: 1.2px;
   color: var(--s-color-gold);
@@ -1600,7 +1599,7 @@ svg {
 
 .s-penutup__caption {
   font-family: var(--s-font-sans);
-  font-size: 12px;
+  font-size: 13.5px;
   font-weight: 500;
   letter-spacing: 3.36px;
   color: var(--s-color-teak);
@@ -1621,7 +1620,7 @@ svg {
   grid-column: 1;
   grid-row: 1;
   font-family: var(--s-font-mincho);
-  font-size: 15px;
+  font-size: 17px;
   font-weight: 400;
   line-height: 1.9;
   color: var(--s-color-emerald);
@@ -1694,7 +1693,7 @@ svg {
 
 .s-lightbox__code {
   font-family: var(--s-font-sans);
-  font-size: 12px;
+  font-size: 14px;
   letter-spacing: 2px;
   color: var(--s-color-gold);
 }
@@ -1706,7 +1705,7 @@ svg {
   border-radius: 999px;
   padding: 6px 14px;
   font-family: var(--s-font-sans);
-  font-size: 12px;
+  font-size: 14px;
   cursor: pointer;
 }
 
@@ -1745,7 +1744,7 @@ svg {
   border-radius: 999px;
   padding: 8px 16px;
   font-family: var(--s-font-sans);
-  font-size: 12px;
+  font-size: 14px;
   letter-spacing: 1px;
   cursor: pointer;
 }
@@ -2076,7 +2075,7 @@ svg {
   }
 
   .s-hero__meta {
-    font-size: 12px;
+    font-size: 13.5px;
     letter-spacing: 3.36px;
   }
 
@@ -2380,6 +2379,25 @@ svg {
   }
 }
 
+@media (max-width: 768px) {
+  .s-audio-btn,
+  .s-hero__audio,
+  .s-hero__guest-pill,
+  .s-hero__drawer,
+  .s-lightbox {
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+  }
+
+  .s-audio-btn {
+    background: rgba(11, 61, 46, 0.96);
+  }
+
+  .s-hero__guest-pill {
+    background: rgba(11, 61, 46, 0.88);
+  }
+}
+
 /* ==========================================
    MOBILE BREAKPOINT (<= 540px, ref 390px)
    ========================================== */
@@ -2392,7 +2410,7 @@ svg {
     top: 14px;
     right: 16px;
     padding: 8px 14px;
-    font-size: 10px;
+    font-size: 12px;
     letter-spacing: 1.5px;
   }
 
@@ -2437,7 +2455,7 @@ svg {
   }
 
   .s-hero__aksara {
-    font-size: 15px;
+    font-size: 16.5px;
     letter-spacing: 0.6px;
   }
 
@@ -2451,8 +2469,8 @@ svg {
   }
 
   .s-hero__meta {
-    font-size: 12px;
-    letter-spacing: 3.36px;
+    font-size: 13.5px;
+    letter-spacing: 3px;
   }
 
   .s-hero__sparkle--lg {
@@ -2513,7 +2531,7 @@ svg {
   }
 
   .s-hero__arsip-sub {
-    font-size: 13px;
+    font-size: 15px;
   }
 
   .s-hero__arsip-arrow {
@@ -2551,8 +2569,8 @@ svg {
   }
 
   .s-sambutan__greeting {
-    font-size: 16px;
-    line-height: 34px;
+    font-size: 17.5px;
+    line-height: 1.85;
   }
 
   .s-sambutan__jawa-block {
@@ -2560,7 +2578,7 @@ svg {
   }
 
   .s-sambutan__jawa {
-    font-size: 14px;
+    font-size: 16px;
   }
 
   .s-sambutan__collage,
@@ -2784,7 +2802,7 @@ svg {
 
 @media (max-width: 370px) {
   .s-hero__aksara {
-    font-size: 13px;
+    font-size: 15px;
   }
 
   .s-hero__rule {
@@ -2793,7 +2811,7 @@ svg {
 
   .s-hero__meta {
     letter-spacing: 2.2px;
-    font-size: 11px;
+    font-size: 12.5px;
   }
 
   .s-galeri__cta {
@@ -2802,7 +2820,7 @@ svg {
   }
 
   .s-galeri__cta-label {
-    font-size: 12px;
+    font-size: 13px;
     letter-spacing: 1.8px;
   }
 }
