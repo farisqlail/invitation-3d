@@ -925,5 +925,50 @@
     "kategori": "Sahabat",
     "tipe": "Digital",
     "catatan": "Teman Rosblok"
+  },
+  {
+    "slug": "gilang",
+    "nama": "Gilang",
+    "label": "Gilang",
+    "sumber": "",
+    "kategori": "",
+    "tipe": "Digital",
+    "catatan": ""
+  },
+  {
+    "slug": "dewa",
+    "nama": "Dewa",
+    "label": "Dewa",
+    "sumber": "",
+    "kategori": "",
+    "tipe": "Digital",
+    "catatan": ""
+  },
+  {
+    "slug": "bagus",
+    "nama": "Bagus",
+    "label": "Bagus",
+    "sumber": "",
+    "kategori": "",
+    "tipe": "Digital",
+    "catatan": ""
+  },
+  {
+    "slug": "pak-suroso",
+    "nama": "Pak Suroso",
+    "label": "Pak Suroso",
+    "sumber": "",
+    "kategori": "",
+    "tipe": "Digital",
+    "catatan": ""
+  },
+  {
+    "slug": "bu-cicik",
+    "nama": "Bu Cicik",
+    "label": "Bu Cicik",
+    "sumber": "",
+    "kategori": "",
+    "tipe": "Digital",
+    "catatan": ""
   }
 ]
