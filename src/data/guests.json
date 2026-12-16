@@ -930,7 +930,7 @@
     "slug": "gilang",
     "nama": "Gilang",
     "label": "Gilang",
-    "sumber": "",
+    "sumber": "Undangan Vita",
     "kategori": "",
     "tipe": "Digital",
     "catatan": ""
@@ -939,7 +939,7 @@
     "slug": "dewa",
     "nama": "Dewa",
     "label": "Dewa",
-    "sumber": "",
+    "sumber": "Undangan Vita",
     "kategori": "",
     "tipe": "Digital",
     "catatan": ""
@@ -948,7 +948,7 @@
     "slug": "bagus",
     "nama": "Bagus",
     "label": "Bagus",
-    "sumber": "",
+    "sumber": "Undangan Vita",
     "kategori": "",
     "tipe": "Digital",
     "catatan": ""
@@ -957,7 +957,7 @@
     "slug": "pak-suroso",
     "nama": "Pak Suroso",
     "label": "Pak Suroso",
-    "sumber": "",
+    "sumber": "Undangan Vita",
     "kategori": "",
     "tipe": "Digital",
     "catatan": ""
@@ -966,6 +966,15 @@
     "slug": "bu-cicik",
     "nama": "Bu Cicik",
     "label": "Bu Cicik",
+    "sumber": "Undangan Vita",
+    "kategori": "",
+    "tipe": "Digital",
+    "catatan": ""
+  },
+  {
+    "slug": "kak-dodik",
+    "nama": "Kak Dodik",
+    "label": "Kak Dodik",
     "sumber": "",
     "kategori": "",
     "tipe": "Digital",
