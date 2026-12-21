@@ -979,5 +979,41 @@
     "kategori": "",
     "tipe": "Digital",
     "catatan": ""
+  },
+  {
+    "slug": "ucup",
+    "nama": "Ucup",
+    "label": "Ucup",
+    "sumber": "Undangan Faris",
+    "kategori": "",
+    "tipe": "Digital",
+    "catatan": ""
+  },
+  {
+    "slug": "doni",
+    "nama": "Doni",
+    "label": "Doni (InterActive)",
+    "sumber": "Undangan Faris",
+    "kategori": "Rekan Kerja",
+    "tipe": "Digital",
+    "catatan": "Rekan InterActive"
+  },
+  {
+    "slug": "mbak-gita",
+    "nama": "Mbak Gita",
+    "label": "Mbak Gita (InterActive)",
+    "sumber": "Undangan Faris",
+    "kategori": "Rekan Kerja",
+    "tipe": "Digital",
+    "catatan": "Rekan InterActive"
+  },
+  {
+    "slug": "ical",
+    "nama": "Ical",
+    "label": "Ical",
+    "sumber": "Undangan Faris",
+    "kategori": "",
+    "tipe": "Digital",
+    "catatan": ""
   }
 ]
