@@ -1024,5 +1024,23 @@
     "kategori": "",
     "tipe": "Digital",
     "catatan": ""
+  },
+  {
+    "slug": "bapak-alex",
+    "nama": "Bapak Alex",
+    "label": "Bapak Alex CEO (VIP)",
+    "sumber": "",
+    "kategori": "",
+    "tipe": "Digital",
+    "catatan": "CEO (VIP)"
+  },
+  {
+    "slug": "naufal",
+    "nama": "Naufal",
+    "label": "Naufal",
+    "sumber": "Undangan Faris",
+    "kategori": "Sahabat",
+    "tipe": "Digital",
+    "catatan": "Teman Stikom"
   }
 ]
